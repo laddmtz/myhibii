@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+  command = "echo 'This is a static site. No build command necessary.'"
+
+[functions]
+  directory = "netlify/functions"
+
+# Optional: Add common headers for better performance and security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer-when-downgrade"
