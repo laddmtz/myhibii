@@ -3,7 +3,7 @@
   command = "echo 'This is a static site. No build command necessary.'"
 
 [functions]
-  directory = "netlify/functions"
+  directory = "vercel/functions"
 
 # Optional: Add common headers for better performance and security
 [[headers]]
